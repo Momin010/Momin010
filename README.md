@@ -1,58 +1,40 @@
-# Momin Aldahdouh
+# Hi, I'm Momin 😁
 
-15 · Tampere, Finland · CTO & Co-founder @ [MowisAI](https://mowisai.com)
+15, Tampere, Finland. I study at Tampereen Normaalikoulu (Norssi) and I run my
+own AI lab, where I work on genuinely insane projects: training my own LLM, and
+pushing AI into aerospace. Flight computers, CFD pipelines, guidance, the whole
+stack.
 
-Self-taught since 12. I build systems — not apps that wrap APIs.  
-Currently: AI agent infrastructure in Rust. Previously: OS dev in NASM/C.
+Most of my week goes to a **stealth startup**. I can't share details yet, but
+it's the most demanding thing I've built and the fastest I've ever learned.
 
----
+I'm a core member of **[STUHI](https://stuhi.org)**, running finance, internal
+operations and the infrastructure under both. We're there to meet the next
+generation of founders and builders, and actually help them.
 
-## MowisAI
+Previously founder and CTO of **MowisAI**, an autonomous AI agent platform built
+for safe, production-grade execution of complex tasks. I'm also somewhat active
+in politics: I've interned at the Mayor's Office in Tampere, and at a ministry
+with a Member of Parliament, formerly Minister of Employment.
 
-> On-premises AI agent infrastructure. Run thousands of isolated agents in parallel on your own hardware.
+Studying quantum physics on the side, aiming for engineering at MIT after high
+school. My goals are bigger than I can picture right now, and staying on the
+sidelines is not an option.
 
-Most agent frameworks coordinate. Most sandboxes execute. MowisAI does both — on your infrastructure, not ours.
+### Some of what I'm building
 
-**Core engine** (`mowisai` binary):
-- Overlayfs/chroot/cgroups sandboxing — each agent gets an isolated filesystem layer
-- Unix socket server with JSON-RPC protocol
-- 75 built-in tools across 14 categories
-- 7-layer orchestration: planner → hub agents → workers, event-driven scheduling
-- 67 tests passing, clean `cargo build`
+| | |
+|---|---|
+| [blender-copilot](https://github.com/Momin010/blender-copilot) | All 3,064 Blender capabilities, handed to an AI copilot through 8 tools |
+| [RL](https://github.com/Momin010/RL) | Stabilization and evasion neural nets for my rockets, running on a Teensy |
+| [OpenRocket-AI-MCP](https://github.com/Momin010/OpenRocket-AI-MCP) | OpenRocket, but an AI can design and fly the rocket with you |
+| [ollama-vulkan-macos](https://github.com/Momin010/ollama-vulkan-macos) | GPU inference on hardware nobody supports: AMD GPUs in Intel Macs |
+| [MominOS](https://github.com/Momin010/MominOS) | A 64-bit OS from scratch in assembly, real mode to long mode |
+| [ferrisboy](https://github.com/Momin010/ferrisboy) | Game Boy emulator in dependency-free Rust. Passes Blargg 11/11 |
 
-**Stack:** Rust · Linux kernel APIs · overlayfs · cgroups · Vertex AI Gemini 2.5 Pro · GCP  
-**Target:** Developers and enterprises that need massive, complex agent workflows — fully sovereign.
+I love meeting and working with new people. If you work in any of this, please
+reach out.
 
-→ [github.com/Momin010/MowisAI](https://github.com/Momin010/MowisAI) · [mowisai.com](https://mowisai.com)
+**[momin@stuhi.org](mailto:momin@stuhi.org)** · [aldahdouh.com](https://www.aldahdouh.com/) · IG [@momin_aldahdouh](https://instagram.com/momin_aldahdouh)
 
----
-
-## MominOS
-
-> 64-bit x86_64 OS built from scratch in assembly — real mode to long mode.
-
-Transitions from 16-bit Real Mode through GDT and 4-level paging into 64-bit Long Mode. Micro-kernel with a working interactive shell.
-
-**What's implemented:**
-- Stage 1 MBR bootloader + Stage 2 loader (A20, GDT, paging, long mode jump)
-- 64-bit micro-kernel with full IDT — all 32 CPU exceptions handled
-- Scrolling VGA driver + keyboard driver
-- Functional CLI shell
-
-**Stack:** NASM · QEMU · Assembly (89%) · x86_64
-
-→ [github.com/Momin010/MominOS](https://github.com/Momin010/MominOS)
-
----
-
-## Stack
-
-**Systems:** Rust · C · NASM Assembly · Linux internals  
-**Web/App:** TypeScript · React · Node.js · Supabase  
-**Infra:** GCP · Vercel · overlayfs · cgroups · Unix sockets  
-
----
-
-## Contact
-
-[momin.aldahdooh@mowisai.com](mailto:momin.aldahdooh@mowisai.com) · [mowisai.com](https://mowisai.com)
+love to meet y'all 😁
