@@ -17,6 +17,8 @@ for safe, production-grade execution of complex tasks. I'm also somewhat active
 in politics: I've interned at the Mayor's Office in Tampere, and at a ministry
 with a Member of Parliament, formerly Minister of Employment.
 
+I've also been working a lot on model rocketry: designing, printing and flying my own rockets, and writing the software around them, from the flight computer to CFD and stability checks.
+
 Studying quantum physics on the side, aiming for engineering at MIT after high
 school. My goals are bigger than I can picture right now, and staying on the
 sidelines is not an option.
@@ -26,7 +28,10 @@ sidelines is not an option.
 | | |
 |---|---|
 | [blender-copilot](https://github.com/Momin010/blender-copilot) | All 3,064 Blender capabilities, handed to an AI copilot through 8 tools |
-| [RL](https://github.com/Momin010/RL) | Stabilization and evasion neural nets for my rockets, running on a Teensy |
+| [airflow](https://github.com/Momin010/airflow) | Rocket CFD from an STL to real numbers, plus a preflight stability and flutter check |
+| [RocketScope](https://github.com/Momin010/RocketScope) | Live 3D rocket telemetry, flight replay and simulation for macOS |
+| [nav-core](https://github.com/Momin010/nav-core) | Flight state estimator in plain C, tested on a real flight log |
+| [rocket-imu](https://github.com/Momin010/rocket-imu) | Flight computer firmware and wiring for my printed rockets |
 | [OpenRocket-AI-MCP](https://github.com/Momin010/OpenRocket-AI-MCP) | OpenRocket, but an AI can design and fly the rocket with you |
 | [ollama-vulkan-macos](https://github.com/Momin010/ollama-vulkan-macos) | GPU inference on hardware nobody supports: AMD GPUs in Intel Macs |
 | [MominOS](https://github.com/Momin010/MominOS) | A 64-bit OS from scratch in assembly, real mode to long mode |
